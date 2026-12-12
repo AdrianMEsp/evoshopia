@@ -125,21 +125,6 @@ export function Hero() {
               sizes="(max-width: 767px) 70vw, 320px"
               className="absolute bottom-0 left-1/2 z-10 h-full w-[70%] -translate-x-1/2 object-contain object-bottom"
             />
-            <div className="absolute top-[40%] right-[11%] z-20 w-[138px] rounded-[14px] bg-white p-3.5 shadow-[0_8px_20px_rgb(16_24_40_/_0.12)]">
-              <span
-                aria-hidden="true"
-                className="mb-2.5 block size-5 rounded-full bg-[#f1e8ff]"
-              />
-              <p className="text-[0.7rem] leading-[1.15] font-extrabold text-[#111111]">
-                lorem lorem
-                <br />
-                lorem
-              </p>
-              <span
-                aria-hidden="true"
-                className="mt-2.5 block h-px w-12 bg-brand/50"
-              />
-            </div>
           </div>
         </Reveal>
 
@@ -154,10 +139,10 @@ export function Hero() {
             return (
               <div
                 key={title}
-                className="flex items-center gap-3"
+                className="group flex items-center gap-3 rounded-xl p-2 transition duration-200 hover:-translate-y-1 hover:bg-[#f4edff] hover:shadow-[0_8px_20px_rgb(91_34_232_/_0.16)]"
               >
                 <span
-                  className={`grid size-7 shrink-0 place-items-center rounded-[9px] text-white ${iconColor}`}
+                  className={`grid size-7 shrink-0 place-items-center rounded-[9px] text-white transition-transform duration-200 group-hover:scale-110 ${iconColor}`}
                 >
                   <Icon className="size-4" />
                 </span>
@@ -167,7 +152,6 @@ export function Hero() {
                     {text}
                   </small>
                 </div>
-                <ArrowRightIcon className="ml-auto size-3.5 shrink-0 text-navy" />
               </div>
             );
           })}
