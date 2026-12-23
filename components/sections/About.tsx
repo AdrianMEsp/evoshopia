@@ -76,7 +76,7 @@ export function About() {
             <div className="absolute inset-0 grid place-items-center">
               <div className="relative h-[108px] w-[170px] overflow-hidden sm:h-[120px] sm:w-[190px]">
                 <Image
-                  src="/images/brand/evosistencia.png"
+                  src="/images/brand/evosistencia2.png"
                   alt="Emblema de Evosistencia"
                   width={190}
                   height={188}

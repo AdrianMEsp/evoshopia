@@ -13,7 +13,7 @@ import { Container } from "@/components/ui/Container";
 import { navLinks } from "@/content/site";
 import { canPurchaseCourses, getUserDisplayName } from "@/lib/auth";
 import { cn } from "@/lib/cn";
-import Logo from "@/public/images/brand/evosistencia.png";
+import Logo from "@/public/images/brand/evosistencia2.png";
 export function Header() {
   const [open, setOpen] = useState(false);
   const [activeHref, setActiveHref] = useState<string | null>(null);

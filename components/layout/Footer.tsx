@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { footer, site } from "@/content/site";
-import Logo from "@/public/images/brand/evosistencia.png";
+import Logo from "@/public/images/brand/evosistencia2.png";
 
 const contactIcons = [MapPin, Mail, FileText];
 

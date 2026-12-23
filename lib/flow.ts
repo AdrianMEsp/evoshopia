@@ -24,7 +24,7 @@ export interface Order {
   items: OrderItem[];
 }
 
-export const LAST_ORDER_STORAGE_KEY = "evosophia.lastOrder";
+export const LAST_ORDER_STORAGE_KEY = "Evosistencia.lastOrder";
 
 export function saveLastOrder(orderDocumentId: string): void {
   if (typeof window === "undefined") return;
