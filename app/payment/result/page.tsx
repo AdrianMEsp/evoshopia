@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { PaymentResultView } from "@/components/views/PaymentResultView";
 
 export const metadata: Metadata = {
-  title: "Resultado del pago | Evosophia",
+  title: "Resultado del pago | Evosistencia",
   description: "Estado del pago de tu curso.",
 };
 

@@ -3,7 +3,7 @@ const rawStrapiUrl =
 
 export const STRAPI_URL = rawStrapiUrl.replace(/\/+$/, "");
 export const API_URL = `${STRAPI_URL}/api`;
-export const TOKEN_STORAGE_KEY = "evosophia.jwt";
+export const TOKEN_STORAGE_KEY = "Evosistencia.jwt";
 
 const errorTranslations: Record<string, string> = {
   "Invalid identifier or password": "Correo o contraseña incorrectos.",

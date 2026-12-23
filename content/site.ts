@@ -50,13 +50,13 @@ export interface SolutionItem {
 }
 
 export const site = {
-  name: "Evosophia",
-  title: "Evosophia | Tecnología con Humanidad®",
+  name: "Evosistencia",
+  title: "Evosistencia | Tecnología con Humanidad®",
   description:
-    "Evosophia transforma organizaciones fortaleciendo personas mediante inteligencia artificial, bienestar organizacional e innovación.",
+    "Evosistencia transforma organizaciones fortaleciendo personas mediante inteligencia artificial, bienestar organizacional e innovación.",
   ogDescription:
     "Consultoría internacional en IA, bienestar, formación y transformación digital.",
-  url: "https://www.evosophia.cl",
+  url: "https://www.Evosistencia.cl",
   themeColor: "#5b22e8",
   email: "contacto@evosistencia.cl",
   location: "Santiago, Chile",
@@ -144,10 +144,10 @@ export const ecosystem = {
     "Una arquitectura de impacto donde consultoría, fundación, tecnología educativa e innovación trabajan de forma integrada.",
   items: [
     {
-      name: "Evosophia",
+      name: "Evosistencia",
       text: "Consultoría estratégica que integra tecnología, bienestar y formación para transformar culturas organizacionales.",
-      logo: "/images/brand/evosistencia.png",
-      alt: "Logo de Evosophia",
+      logo: "/images/brand/evosistencia2.png",
+      alt: "Logo de Evosistencia",
     },
     {
       name: "Fundación Vive Tu Mente",
@@ -251,7 +251,7 @@ export const programs = {
 };
 
 export const reasons = {
-  eyebrow: "Por qué Evosophia",
+  eyebrow: "Por qué Evosistencia",
   title: "Una consultora construida desde disciplinas complementarias.",
   items: [
     {
@@ -286,7 +286,7 @@ export const about = {
   eyebrow: "Nosotros",
   title: "Tecnología con propósito humano.",
   description:
-    "Evosophia nace para cerrar la brecha entre el avance tecnológico y la estabilidad emocional de las personas. Combinamos experiencia en tecnología, psicología, educación y emprendimiento para crear programas y soluciones que fortalecen organizaciones desde dentro.",
+    "Evosistencia nace para cerrar la brecha entre el avance tecnológico y la estabilidad emocional de las personas. Combinamos experiencia en tecnología, psicología, educación y emprendimiento para crear programas y soluciones que fortalecen organizaciones desde dentro.",
   bullets: [
     {
       title: "Diseño de programas",
@@ -310,7 +310,7 @@ export const successCases = {
   description:
     "Este espacio cuenta con recursos para acompañar cada etapa: verificación, indicadores de impacto, testimonios institucionales y aprendizajes de implementación.",
   highlight: "Próximamente:",
-  text: "datos, alianzas estratégicas y una base sistematizada del ecosistema Evosophia.",
+  text: "datos, alianzas estratégicas y una base sistematizada del ecosistema Evosistencia.",
 };
 
 export const blog = {
@@ -353,7 +353,7 @@ export const cart = {
 
 export const cta = {
   title: "Agenda una reunión estratégica.",
-  text: "Conversemos cómo Evosophia puede ayudar a tu organización a integrar tecnología, bienestar e innovación.",
+  text: "Conversemos cómo Evosistencia puede ayudar a tu organización a integrar tecnología, bienestar e innovación.",
   button: {
     label: "Agendar reunión",
     href: "mailto:contacto@evosistencia.cl?subject=Agendar%20reuni%C3%B3n%20estrat%C3%A9gica",
@@ -392,5 +392,5 @@ export const footer = {
     },
   ],
   legal: "Privacidad · Términos · Accesibilidad",
-  copyright: "© 2026 Evosophia. Todos los derechos reservados.",
+  copyright: "© 2026 Evosistencia. Todos los derechos reservados.",
 };

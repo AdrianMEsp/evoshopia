@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/brand/evosistencia.png",
+        url: "/images/brand/evosistencia2.png",
         width: 1080,
         height: 1080,
         alt: site.name,
